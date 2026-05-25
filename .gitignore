@@ -1,0 +1,5 @@
+.DS_Store
+*.crc
+csv_data/
+raw_parquet/
+
